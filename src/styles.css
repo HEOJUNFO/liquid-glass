@@ -64,6 +64,9 @@
   --kind-fixed: #954f00;
   --kind-removed: #b4234a;
 
+  /* The Beta pill beside the wordmark: indigo, 4.5:1 on its 13% wash. */
+  --beta: #4338ca;
+
   --tok-keyword: #b4237e;
   --tok-string: #0a7d55;
   --tok-tag: #2463d6;
@@ -110,6 +113,8 @@
   --kind-fixed: #f2c27b;
   --kind-removed: #f58aa6;
 
+  --beta: #a5b4fc;
+
   --tok-keyword: #f37ac2;
   --tok-string: #6fd3a3;
   --tok-tag: #7cb0ff;
@@ -135,6 +140,7 @@
   --color-kind-improved: var(--kind-improved);
   --color-kind-fixed: var(--kind-fixed);
   --color-kind-removed: var(--kind-removed);
+  --color-beta: var(--beta);
 
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);

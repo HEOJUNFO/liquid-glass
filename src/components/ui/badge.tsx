@@ -18,6 +18,7 @@ const badgeVariants = cva(
         improved: 'bg-kind-improved/13 text-kind-improved',
         fixed: 'bg-kind-fixed/13 text-kind-fixed',
         removed: 'bg-kind-removed/13 text-kind-removed',
+        beta: 'bg-beta/13 text-beta',
       },
       size: {
         sm: 'h-4 px-1.5 text-micro leading-none',

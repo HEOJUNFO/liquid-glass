@@ -3207,6 +3207,20 @@ export const CHANGE_KINDS: ChangeKind[] = ['new', 'improved', 'fixed', 'removed'
 
 export const RELEASES: Release[] = [
   {
+    version: '3.1.6',
+    date: '2026-12-06',
+    title: t('The header says the kit is in beta.', 'Başlık, kitin beta olduğunu söylüyor.'),
+    changes: [
+      {
+        kind: 'improved',
+        text: t(
+          'A small indigo Beta pill sits beside the Liquid Glass name in the header.',
+          'Başlıktaki Liquid Glass adının yanında küçük, çivit renkli bir Beta etiketi var.',
+        ),
+      },
+    ],
+  },
+  {
     version: '3.1.5',
     date: '2026-12-06',
     title: t('Input is frosted again, in Search\'s field glass; its example\'s button is blue and its field has no clear button.', 'Input yeniden buzlu, Search\'ün alan camında; örneğinin butonu mavi ve alanında temizle düğmesi yok.'),

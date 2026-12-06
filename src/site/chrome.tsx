@@ -57,9 +57,14 @@ export const LOGO_MARK = [
  *  the footer. */
 export function Wordmark({ className = '' }: { className?: string }) {
   return (
-    <span className={`text-[1.3125rem] leading-none tracking-[-0.03em] ${className}`}>
-      <span className="font-light">Liquid</span>
-      <span className="font-semibold">Glass</span>
+    <span className={`inline-flex items-center gap-2 ${className}`}>
+      <span className="text-[1.3125rem] leading-none tracking-[-0.03em]">
+        <span className="font-light">Liquid</span>
+        <span className="font-semibold">Glass</span>
+      </span>
+      <Badge variant="beta" size="sm">
+        Beta
+      </Badge>
     </span>
   )
 }
